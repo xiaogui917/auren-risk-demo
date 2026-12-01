@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+response.json
+evidence.json
+output/
+.codeartsdoer/
+.opencode/

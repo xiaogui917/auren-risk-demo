@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "NVDA": 40,
+    "MSFT": 30,
+    "GOOGL": 20,
+    "ETH-USD": 10
+  },
+  "period": "2y"
+}
